@@ -66,8 +66,4 @@ This project analyzes the Titanic dataset using Python and Pandas. The goal was 
 * Family size influenced survival outcomes.
 * Fare and passenger class showed strong relationships with survival.
 
-## Author
-
-Chanchal Kumari
-B.Tech, IIIT Bhagalpur
 
